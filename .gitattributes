@@ -1,0 +1,2 @@
+# Preserve literal command output, including the validator's trailing blank line.
+docs/evidence/verification.txt -whitespace

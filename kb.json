@@ -1,0 +1,8 @@
+{
+  "version": 2,
+  "profile": "personal",
+  "owner": "sample-user",
+  "owner_path": ".",
+  "kit_path": "system",
+  "capture_path": "sources"
+}

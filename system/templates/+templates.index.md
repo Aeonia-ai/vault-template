@@ -1,0 +1,26 @@
+# Navigation
+
+> Links only; content lives in the linked records.
+
+- [artifact](artifact.md)
+- [claim](claim.md)
+- [concept](concept.md)
+- [decision](decision.md)
+- [experience](experience.md)
+- [intention](intention.md)
+- [interaction](interaction.md)
+- [investigation](investigation.md)
+- [organization](organization.md)
+- [person](person.md)
+- [place](place.md)
+- [practice](practice.md)
+- [project](project.md)
+- [publication](publication.md)
+- [question](question.md)
+- [relationship](relationship.md)
+- [resource](resource.md)
+- [session](session.md)
+- [source](source.md)
+- [synthesis](synthesis.md)
+- [system](system.md)
+- [thread](thread.md)

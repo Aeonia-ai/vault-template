@@ -1,0 +1,16 @@
+# Start here
+
+This collection is designed as an extension of human consciousness, supporting memory, attention, reflection, imagination, relationships and intention through ordinary files and conversations with assistants. A Knowledge Operating System (KOS) is the practice of recovering purpose, context and ongoing understanding between sessions.
+
+1. Read [AI_GUIDE.md](AI_GUIDE.md) for source, ownership and write rules.
+2. From the collection root, run `python3 system/scripts/kb.py info .` when the helper is available (in an adopted collection, use `python3 .kb-template/scripts/kb.py info .`). If the helper is unavailable, read the needed fields directly from `kb.json` without dumping its preservation inventory. Open the `overview.md` at `owner_path`. This is the default selected owner, not authorization to read or publish other collections.
+3. When establishing or broadening scope, read [the full use-case map](methods/use-cases.md). For growing or existing collections, use [subject structure patterns](methods/subject-structure.md) to retain meaningful depth and distinguish subject content from operating machinery. Help the person choose relevant situations across personal, relational, creative, practical and shared life; do not assume project delivery is the default. Follow that overview to the relevant subject and existing record. Use local navigation indexes, `retrieve`, `context`, `related` and targeted text search before creating another owner for the same information. These are bounded reading aids; open the relevant sources and check their dates and standing.
+4. Select a skill from [the manifest](skills/manifest.md). Read its `SKILL.md` explicitly if your host does not discover repository skills. Orientation, capture, integration, maintenance, continuity and networking each have a separate capability.
+5. Do the user's work within the authorized scope. Preserve original input before interpreting it. Distinguish proposals, accepted decisions, observations and unknowns.
+6. Record material changes, evidence and a useful resume point in the relevant thread/session record, then update affected navigation and run `python3 system/scripts/kb.py check .`.
+
+Read only the records relevant to the task; the complete collection need not enter the agent's context. Where existing instructions or owners differ, surface the conflict rather than silently installing a second process.
+
+To set up a new collection, run `python3 system/scripts/kb.py init TARGET --owner SLUG`, adding `--profile team` or `--profile project` when appropriate. To adopt an existing collection, inspect its rules and owners, then use `adopt SOURCE TARGET --owner SLUG` to create a separate companion copy. Use [the adoption guide](methods/adoption.md). Folder names and metadata do not enforce access controls.
+
+For a custom subject path, use `area ROOT RECIPE --path OWNER_RELATIVE_PATH`, adding `--existing` to register an existing directory without overwriting its overview. For selected subjects, use [workflow recipes](methods/subject-workflows.md). The [helper reference](methods/tools.md) covers new records, search, backup/restore and host skill copies. In an adopted collection, run commands through the helper under its `kit_path`; existing entry points remain authoritative.

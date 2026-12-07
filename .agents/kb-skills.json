@@ -1,0 +1,26 @@
+{
+  "kb-capture": {
+    "source": "system/skills/kb-capture/SKILL.md",
+    "sha256": "0d79e74c63ae91216585cf99849d73089584d77723751c4d0657c5d0b3b0deac"
+  },
+  "kb-integrate": {
+    "source": "system/skills/kb-integrate/SKILL.md",
+    "sha256": "ad1753319399c29d52b5fa15e7a9a6312e134e371aeff2c51057f05a71759cf1"
+  },
+  "kb-maintain": {
+    "source": "system/skills/kb-maintain/SKILL.md",
+    "sha256": "a940dc6a3518efc2256236898967cc67e1882afb98d9a6701023c8e76719b296"
+  },
+  "kb-networking": {
+    "source": "system/skills/kb-networking/SKILL.md",
+    "sha256": "391c1e9970bd8b51f3c0e7712e500f6709e2df749c8ad87749354100cc526574"
+  },
+  "kb-orient": {
+    "source": "system/skills/kb-orient/SKILL.md",
+    "sha256": "efc1ac278d375bf3d7010d4d848b801727f7010cd312b32fc020b9c32b34309b"
+  },
+  "kb-session-writeback": {
+    "source": "system/skills/kb-session-writeback/SKILL.md",
+    "sha256": "6a21c87c6988a71e4a3870d33a2954b1ab27871cfd62dede6876faded75c9dc0"
+  }
+}

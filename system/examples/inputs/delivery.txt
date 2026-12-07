@@ -1,0 +1,3 @@
+Fictional decision and test receipt, 2026-01-11
+Mira: I accept an outline draft with a purpose, first chapter and two candidate evenings. This does not authorize invitations or a room booking.
+Dev: I opened outline-v1.md and found all three requested sections. No participant has reviewed it, and no gathering has taken place.

@@ -1,0 +1,565 @@
+[
+  {
+    "slug": "kos-continuity",
+    "title": "KOS and cognitive continuity",
+    "patterns": [
+      "thread",
+      "session",
+      "source",
+      "question"
+    ],
+    "steps": [
+      "If a thread is already named, recover its purpose and current understanding. If not, read the person’s stated purpose and relevant indexes, then offer a few linked questions, ideas or experiences worth revisiting and explain why.",
+      "Let the person choose what deserves attention. Recency, obligations, open questions and creative interest are separate clues; an idea not mentioned recently is not necessarily forgotten or important.",
+      "Link supplied sources and record meaningful changes, preserving the person’s account separately from interpretation.",
+      "Distinguish dated sessions from ongoing understanding, and preserve memory associations and activity contexts as linked knowledge when useful; context pages route to domain owners rather than copying them.",
+      "Leave a useful return point: an open question, reflection, optional action or chosen pause. A thread need not become a project or have a next task."
+    ],
+    "evidence": "A session receipt records what happened; the thread carries the current understanding."
+  },
+  {
+    "slug": "identity-values-direction",
+    "title": "Identity, values and life direction",
+    "patterns": [
+      "person",
+      "intention",
+      "experience",
+      "decision"
+    ],
+    "steps": [
+      "Capture a dated first-person account and link it to the existing person record.",
+      "Identify stated values and aspirations in their own words.",
+      "Connect a chosen direction to the decisions it informs and revisit it when the person changes it."
+    ],
+    "evidence": "A stated aspiration is not evidence that a decision or outcome occurred."
+  },
+  {
+    "slug": "professional-relationships",
+    "title": "Networking and professional relationships",
+    "patterns": [
+      "person",
+      "organization",
+      "relationship",
+      "interaction",
+      "project"
+    ],
+    "steps": [
+      "Identify the people and organizations involved without creating duplicate identities.",
+      "Record the meeting or introduction with participants, context and source.",
+      "Link the ongoing relationship and any separate opportunity, including only explicitly stated next steps."
+    ],
+    "evidence": "An introduction or meeting is evidence of contact, not an accepted opportunity."
+  },
+  {
+    "slug": "family-and-chosen-family",
+    "title": "Intimate relationships, family and chosen family",
+    "patterns": [
+      "person",
+      "relationship",
+      "experience",
+      "decision"
+    ],
+    "steps": [
+      "Identify the participants and shared context of the relationship.",
+      "Record each supplied perspective with attribution and link relevant life episodes.",
+      "Capture any stated agreement with its participants, scope and conditions."
+    ],
+    "evidence": "A person’s account is their perspective; an agreement requires evidence of what participants actually agreed."
+  },
+  {
+    "slug": "collaboration-conversation",
+    "title": "Shared collaboration and conversation",
+    "patterns": [
+      "interaction",
+      "source",
+      "synthesis",
+      "concept",
+      "decision"
+    ],
+    "steps": [
+      "Link the original conversation or supplied capture and identify its participants and date.",
+      "Write a recap that attributes contributions and preserves relevant quotations.",
+      "Connect evolving concepts and any explicit actions or decisions to their owners."
+    ],
+    "evidence": "A recap is an interpretation of a source; a suggested action is not a commitment."
+  },
+  {
+    "slug": "dreams-journals-experience",
+    "title": "Dreams, journals and lived experience",
+    "patterns": [
+      "experience",
+      "concept",
+      "artifact",
+      "synthesis"
+    ],
+    "steps": [
+      "Retain the first-person account and its date or known context.",
+      "Mark tentative interpretations and recurring motifs separately from the account.",
+      "Link any creative seed to a later work or reflection without treating it as a diagnosis."
+    ],
+    "evidence": "The dream or journal entry is an account; a motif or interpretation is a subsequent reading."
+  },
+  {
+    "slug": "body-health-care-energy",
+    "title": "Body, health, care and energy",
+    "patterns": [
+      "experience",
+      "question",
+      "practice",
+      "source",
+      "resource"
+    ],
+    "steps": [
+      "Record the person’s reported experience and relevant context in their words.",
+      "Collect care questions, stated preferences and references the person wants to use.",
+      "Link a chosen practice or service to the experience and record subsequent observations."
+    ],
+    "evidence": "A reported experience and a chosen practice do not establish a diagnosis or the authority of medical evidence."
+  },
+  {
+    "slug": "personal-finance-administration",
+    "title": "Personal finance, accounting and administration",
+    "patterns": [
+      "resource",
+      "source",
+      "decision",
+      "project"
+    ],
+    "steps": [
+      "Identify the account, transaction or obligation and its holder, units and counterparties.",
+      "Link the official source and record any due date, conditions and payment evidence.",
+      "Keep estimates or scenarios separate and connect any selected administrative work to its next action."
+    ],
+    "evidence": "An estimate or proposed payment is not a transaction; payment evidence and official records retain their own authority."
+  },
+  {
+    "slug": "safety-security-exposure",
+    "title": "Safety, security and exposure management",
+    "patterns": [
+      "question",
+      "experience",
+      "system",
+      "decision",
+      "source"
+    ],
+    "steps": [
+      "Describe the observed exposure or incident and identify affected entities and sources.",
+      "Record unresolved risk questions separately from confirmed observations.",
+      "Link the owner’s chosen response and any recovery evidence to the affected system or procedure."
+    ],
+    "evidence": "A risk interpretation is not a confirmed incident, and a proposed precaution is not an adopted restriction."
+  },
+  {
+    "slug": "education-learning-skills",
+    "title": "Education, learning and skill development",
+    "patterns": [
+      "intention",
+      "project",
+      "practice",
+      "source",
+      "investigation"
+    ],
+    "steps": [
+      "State the learning goal and link relevant curriculum or source material.",
+      "Choose an exercise or practice and record attempts and feedback.",
+      "Connect demonstrated skills to concrete work or observations and adjust the next practice."
+    ],
+    "evidence": "Enrollment and badges differ from evidence of a demonstrated skill."
+  },
+  {
+    "slug": "travel-places-fieldwork",
+    "title": "Travel, places and field experiences",
+    "patterns": [
+      "place",
+      "project",
+      "interaction",
+      "experience",
+      "source"
+    ],
+    "steps": [
+      "Identify places and outline the journey or field visit.",
+      "Link plans and any actual bookings to their source records and conditions.",
+      "Capture dated field observations and connect them to later reflections or creative work."
+    ],
+    "evidence": "An itinerary is a plan; booking evidence and lived observations establish different things."
+  },
+  {
+    "slug": "equipment-assets-resources",
+    "title": "Equipment, assets and practical resources",
+    "patterns": [
+      "resource",
+      "system",
+      "source",
+      "practice",
+      "project"
+    ],
+    "steps": [
+      "Identify the asset, holder, specifications and ownership evidence.",
+      "Link the projects, systems and dependencies that use it.",
+      "Record maintenance or operating procedures and the actual work performed."
+    ],
+    "evidence": "A specification or planned service is distinct from proof of ownership or completed maintenance."
+  },
+  {
+    "slug": "media-and-influences",
+    "title": "Books, films, games, music and influences",
+    "patterns": [
+      "artifact",
+      "person",
+      "source",
+      "synthesis",
+      "concept"
+    ],
+    "steps": [
+      "Preserve the source or first-person encounter and identify the work separately from the reader’s interpretation.",
+      "Connect relevant excerpts, attributed readings, concepts and cross-source syntheses; choose media groupings only when they help actual navigation.",
+      "Link a proposed influence or adaptation to the relevant creative work, question or practice. Label proposed connections; resemblance alone is not evidence of a causal lineage or successful effect."
+    ],
+    "evidence": "The source work and a reader’s interpretation of its influence are separate records."
+  },
+  {
+    "slug": "ideas-cross-domain-synthesis",
+    "title": "Emerging ideas and cross-domain synthesis",
+    "patterns": [
+      "concept",
+      "question",
+      "claim",
+      "synthesis",
+      "source"
+    ],
+    "steps": [
+      "Name the emerging concepts and record the association in context.",
+      "Link the sources and examples that suggest the connection, including counterexamples.",
+      "Develop a provisional explanation and link any later essay or application back to it."
+    ],
+    "evidence": "An association or synthesis is a proposed reading, not an established causal claim."
+  },
+  {
+    "slug": "art-writing-creative-production",
+    "title": "Art, writing and creative production",
+    "patterns": [
+      "intention",
+      "artifact",
+      "source",
+      "decision",
+      "publication"
+    ],
+    "steps": [
+      "Record the creator’s intention and link relevant influences or world notes.",
+      "Track drafts, assets and revisions with their source files and artistic decisions.",
+      "Link a selected finished artifact to publication evidence when publication actually occurs.",
+      "Retain subject-specific structure for works, drafts, assets, performances and revisions when meaningful; a generic project form is not the complete creative archive."
+    ],
+    "evidence": "A draft, an artistic decision and a published version each require their own evidence."
+  },
+  {
+    "slug": "business-strategy-operations",
+    "title": "Company, business strategy and operations",
+    "patterns": [
+      "organization",
+      "intention",
+      "decision",
+      "project",
+      "practice"
+    ],
+    "steps": [
+      "Identify the organization, roles and continuing responsibilities.",
+      "Record the strategy and the decisions that select work in service of it.",
+      "Link projects to operating practices and obligations that continue beyond individual projects.",
+      "Separate enduring organizational knowledge and recurring responsibilities from selected projects, current execution trackers and dated meeting evidence."
+    ],
+    "evidence": "A strategy expresses direction; a selected project or completed operating duty is a separate event."
+  },
+  {
+    "slug": "legal-ip-contracts",
+    "title": "Legal matters, intellectual property and contractual obligations",
+    "patterns": [
+      "source",
+      "resource",
+      "decision",
+      "question",
+      "person"
+    ],
+    "steps": [
+      "Link the source document and identify the parties, rights, licenses and obligations it describes.",
+      "Distinguish proposed terms from executed agreements and record relevant dates and conditions.",
+      "Attribute interpretations to their source and qualified owner, and retain references to official records in their existing home."
+    ],
+    "evidence": "A proposed term or attributed interpretation is not itself an executed agreement or an official record."
+  },
+  {
+    "slug": "funding-customers-partnerships",
+    "title": "Funding, customers, partnerships and offers",
+    "patterns": [
+      "person",
+      "organization",
+      "relationship",
+      "project",
+      "resource",
+      "decision"
+    ],
+    "steps": [
+      "Identify the relationship and the opportunity or account as distinct records.",
+      "Record proposed offer terms, source and counterparties.",
+      "Link a selected agreement to its explicit obligations, delivery criteria and acceptance evidence."
+    ],
+    "evidence": "A proposed offer is not an agreement; delivery and acceptance need their own evidence."
+  },
+  {
+    "slug": "markets-comparables-evidence",
+    "title": "Markets, comparable products and outside evidence",
+    "patterns": [
+      "source",
+      "interaction",
+      "claim",
+      "investigation",
+      "synthesis"
+    ],
+    "steps": [
+      "Collect interview and comparable-product sources with their context and dates.",
+      "Extract scoped observations and record units and applicability for numbers.",
+      "Connect the evidence to hypotheses, alternatives and a comparison that states its limits."
+    ],
+    "evidence": "An interview reports a participant’s account; a comparable or estimate does not prove a market-wide claim."
+  },
+  {
+    "slug": "conferences-events-communities",
+    "title": "Conferences, events and communities",
+    "patterns": [
+      "organization",
+      "interaction",
+      "person",
+      "relationship",
+      "synthesis"
+    ],
+    "steps": [
+      "Identify the event, community, participants and available source material.",
+      "Record encounters and learning with dates and attribution.",
+      "Link subsequent relationship history and project implications to their respective owners."
+    ],
+    "evidence": "Attendance or an encounter is distinct from a continuing relationship or accepted project decision."
+  },
+  {
+    "slug": "technology-vendors-tools",
+    "title": "Technology, vendors and external tools",
+    "patterns": [
+      "system",
+      "organization",
+      "investigation",
+      "decision",
+      "source"
+    ],
+    "steps": [
+      "Identify the provider, tool, capability and intended use.",
+      "Record the trial method, configuration and actual observations alongside source claims.",
+      "Capture the decision to adopt, reject or defer for the specified use and link dependencies."
+    ],
+    "evidence": "A vendor claim and trial result are different evidence; a trial does not itself establish adoption."
+  },
+  {
+    "slug": "product-experience-game-world",
+    "title": "Product, experience, game and world design",
+    "patterns": [
+      "intention",
+      "concept",
+      "decision",
+      "artifact",
+      "system"
+    ],
+    "steps": [
+      "Describe the intended audience experience and the creative intent behind it.",
+      "Connect influences to specific rules, entities, content and capabilities.",
+      "Record the decision maker and scope of creative choices and link designs or prototypes that express them.",
+      "Let the domain retain meaningful substructure for audience, characters, rules, world notes, capabilities and releases; a design document is not evidence of running content."
+    ],
+    "evidence": "An intended experience and a design are proposals; observed participant experience requires separate evidence."
+  },
+  {
+    "slug": "shared-capability-lineage",
+    "title": "Shared capability and source lineage",
+    "patterns": [
+      "system",
+      "concept",
+      "source",
+      "decision",
+      "artifact"
+    ],
+    "steps": [
+      "Identify the original case and the mechanism it uses.",
+      "Compare candidate applications by function, interface and scope before combining them.",
+      "Record each adaptation’s source, preserved behavior, changes and decision."
+    ],
+    "evidence": "Similarity is a comparison, not proof that two capabilities have the same scope or behavior."
+  },
+  {
+    "slug": "meaning-culture-beliefs",
+    "title": "Meaning, culture, beliefs and conceptual frameworks",
+    "patterns": [
+      "concept",
+      "intention",
+      "claim",
+      "synthesis",
+      "source"
+    ],
+    "steps": [
+      "Record the authored vocabulary, symbols or interpretation in context.",
+      "Separate chosen values and practices from claims about how the world works.",
+      "Link applications and competing interpretations to their sources and any evidence for predictions."
+    ],
+    "evidence": "An authored interpretation or value is distinct from an empirical claim and its supporting evidence."
+  },
+  {
+    "slug": "governance-ethics-organization",
+    "title": "Governance, ethics and collective organization",
+    "patterns": [
+      "organization",
+      "intention",
+      "decision",
+      "question",
+      "claim"
+    ],
+    "steps": [
+      "Identify the actors, decision rights and scope of the collective arrangement.",
+      "Record principles, policies, exceptions and the choices made under them.",
+      "Link disputes and claimed outcomes to the relevant perspectives and evidence."
+    ],
+    "evidence": "A principle or proposed policy differs from an adopted decision and from evidence of its outcomes."
+  },
+  {
+    "slug": "inquiry-hypotheses-learning",
+    "title": "Inquiry, hypotheses and empirical learning",
+    "patterns": [
+      "question",
+      "claim",
+      "investigation",
+      "source",
+      "synthesis"
+    ],
+    "steps": [
+      "State the question, exact claim, scope and plausible alternatives.",
+      "Record the method version and execute or document each actual attempt with observations and missing data.",
+      "Assess supporting and contrary results and link the reviewed conclusion to the decision it informs."
+    ],
+    "evidence": "A completed attempt can produce a negative or inconclusive result; completion does not establish the claim."
+  },
+  {
+    "slug": "plans-delivery-acceptance",
+    "title": "Plans, delivery and acceptance",
+    "patterns": [
+      "intention",
+      "project",
+      "decision",
+      "artifact",
+      "interaction"
+    ],
+    "steps": [
+      "State the goal and define milestones, dependencies and bounded acceptance.",
+      "Name the implementation owner and identify the next ready task and expected artifact.",
+      "Record actual results and obtain the relevant consumer’s acceptance for each scope."
+    ],
+    "evidence": "Finishing a task or child milestone does not by itself accept its parent outcome."
+  },
+  {
+    "slug": "assistants-agents-methods",
+    "title": "Assistants, agents and reusable methods",
+    "patterns": [
+      "person",
+      "practice",
+      "system",
+      "source",
+      "investigation"
+    ],
+    "steps": [
+      "Describe the role, instruction source and capability needed for the work.",
+      "Link each reusable method or entry point to its owner instructions and intended use.",
+      "Record delegation, review and observed execution separately from installation or availability."
+    ],
+    "evidence": "An installed method or assigned role does not prove that an assistant used it correctly."
+  },
+  {
+    "slug": "infrastructure-operations",
+    "title": "Infrastructure, services and operational support",
+    "patterns": [
+      "system",
+      "practice",
+      "source",
+      "interaction",
+      "investigation"
+    ],
+    "steps": [
+      "Identify the service, machine, configuration version, consumers and dependencies.",
+      "Link the applicable runbook and record the incident or operational request.",
+      "Capture the actual steps, results and recovery checks as an execution receipt.",
+      "Keep knowledge about services and domain-specific tools in the subject; reserve the common toolkit for machinery that operates the knowledge base itself."
+    ],
+    "evidence": "A runbook describes a procedure; a receipt shows what was actually done and verified."
+  },
+  {
+    "slug": "automation-resumable-work",
+    "title": "Automation and resumable work",
+    "patterns": [
+      "system",
+      "project",
+      "thread",
+      "session",
+      "decision"
+    ],
+    "steps": [
+      "Define the trigger, goal and bounded task with its parent context.",
+      "Record the state needed to resume and the judgment or decision governing any next action.",
+      "Link the dispatched work and its result back to the parent thread for reconciliation."
+    ],
+    "evidence": "A trigger or queued task is not evidence of execution; an execution result still needs reconciliation."
+  },
+  {
+    "slug": "runtime-content-participant-state",
+    "title": "Runtime content and participant state",
+    "patterns": [
+      "artifact",
+      "publication",
+      "system",
+      "experience",
+      "investigation"
+    ],
+    "steps": [
+      "Identify the content definition and the selected release or versioned contract.",
+      "Link the shared environment and participant view to the applicable release.",
+      "Record execution evidence and distinguish content revisions from changes in participant state."
+    ],
+    "evidence": "A content definition or release is distinct from the state and experience observed during execution."
+  },
+  {
+    "slug": "communication-public-presence",
+    "title": "Communication, publishing and public presence",
+    "patterns": [
+      "artifact",
+      "intention",
+      "decision",
+      "publication",
+      "source"
+    ],
+    "steps": [
+      "Identify the intended audience and draft the message from linked source material.",
+      "Record the selected revision and any explicit authorization relevant to sharing it.",
+      "Link publication, sending or delivery receipts only when those events actually occur."
+    ],
+    "evidence": "A draft or authorization is not evidence that a message was sent, delivered or read."
+  },
+  {
+    "slug": "knowledge-maintenance-portability",
+    "title": "Knowledge maintenance, portability and evaluation",
+    "patterns": [
+      "source",
+      "practice",
+      "system",
+      "investigation",
+      "decision"
+    ],
+    "steps": [
+      "Identify the current entrypoint, navigation and record owners for the material.",
+      "Compare changed sources and revisions with the affected reading map and templates.",
+      "Run a fresh-session retrieval scenario and record repairs and test results separately from installation checks."
+    ],
+    "evidence": "An installer check shows installation state; a retrieval scenario supplies separate evidence of actual use."
+  }
+]

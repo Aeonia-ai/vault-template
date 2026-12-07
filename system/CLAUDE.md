@@ -1,0 +1,3 @@
+# Agent entry point
+
+Read and follow [BOOTSTRAP.md](BOOTSTRAP.md). It owns startup and routes to working rules, the selected owner and repository-local skills.
