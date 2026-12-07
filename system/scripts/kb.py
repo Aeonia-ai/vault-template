@@ -27,7 +27,7 @@ NAMESPACES = ('users', 'teams', 'workspaces', 'shared', 'public')
 PROFILES = {'personal': 'users', 'team': 'teams', 'project': 'workspaces'}
 TOOLKIT_DOCUMENTS = ('BOOTSTRAP.md', 'AI_GUIDE.md', 'AGENTS.md', 'CLAUDE.md')
 TOOLKIT_DIRECTORIES = ('methods', 'templates', 'skills')
-RUNTIME_SCRIPTS = ('kb.py', 'lifecycle.py', 'paths.py', 'knowledge.py', 'retrieval.py', 'maintenance.py')
+RUNTIME_SCRIPTS = ('kb.py', 'lifecycle.py', 'paths.py', 'knowledge.py', 'retrieval.py', 'maintenance.py', 'host.py', 'subject_coverage.py')
 
 
 def write(path, text):
@@ -724,6 +724,9 @@ def main():
         if command=='review':
             operation.add_argument('--source',action='append',default=None)
             operation.add_argument('--as-of')
+    host_cmd = commands.add_parser('host')
+    host_cmd.add_argument('root', type=Path)
+    host_cmd.add_argument('request', help='JSON request file, or - for standard input')
     migrate = commands.add_parser('adopt')
     migrate.add_argument('source', type=Path)
     migrate.add_argument('target', type=Path)
@@ -781,6 +784,16 @@ def main():
                 result=maintenance.apply_proposal(store,json.loads(args.proposal.read_text(encoding='utf-8')),args.reviewed_by)
             else:result=maintenance.review(store,args.source,args.as_of)
             print(json.dumps(result,indent=2,ensure_ascii=False))
+        elif args.command == 'host':
+            if __package__:
+                from .knowledge import Collection
+                from . import retrieval, host
+            else:
+                from knowledge import Collection
+                import retrieval, host
+            request = json.load(sys.stdin) if args.request == '-' else json.loads(Path(args.request).read_text(encoding='utf-8'))
+            store = Collection(args.root.resolve(), sys.modules[__name__], scope=request.get('scope'))
+            print(json.dumps(host.execute(store, request, retrieval), indent=2, ensure_ascii=False))
         elif args.command == 'skills':
             print(json.dumps({'discovery_skills': register_skills(args.root.resolve())}))
         elif args.command == 'adopt':

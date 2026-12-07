@@ -59,7 +59,7 @@ Use `--profile team` or `--profile project` for other ownership namespaces. Setu
 
 ## Give it to your assistant
 
-Open the new collection as a project and ask the assistant to read BOOTSTRAP.md. AGENTS.md and CLAUDE.md route there. Six project-local skills are available through Codex's `.agents/skills` discovery convention, with canonical instructions in `system/skills/`. Other hosts can load them explicitly. See [host setup and its tested boundary](system/methods/host-setup.md).
+Open the new collection as a project and ask the assistant to read BOOTSTRAP.md. AGENTS.md and CLAUDE.md route there. Eight project-local skills are available through Codex's `.agents/skills` discovery convention, with canonical instructions in `system/skills/`. Other hosts can load them explicitly. See [host setup and its tested boundary](system/methods/host-setup.md).
 
 A short handoff you can give your assistant:
 
@@ -79,6 +79,10 @@ create or adopt -> select useful subjects -> capture originals
                                          -> write back and resume
                                          -> back up, restore and continue
 ```
+
+## Prepare and resume work
+
+Use the [preparation skill](system/skills/kb-prepare/SKILL.md) to assemble a sourced briefing. The [conversation guide](system/methods/portable-host.md) explains how an assistant can recover context and preserve a contribution. Each external assistant connection needs its own test.
 
 ## Existing notes and recovery
 

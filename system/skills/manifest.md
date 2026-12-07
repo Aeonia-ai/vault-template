@@ -1,9 +1,11 @@
 # Operating skills
 
-These are six repository-local skills authored for the portable design, not copies of globally installed skills. All are included by setup. BOOTSTRAP.md routes explicit loading; generated copies under `.agents/skills` support project-local Codex discovery. No global installation has been performed. Record any local adaptation and verification here. A file existing, a host discovering it and an agent using it correctly are three different observations.
+These are eight repository-local skills authored for the portable design, not copies of globally installed skills. All are included by setup. BOOTSTRAP.md routes explicit loading; generated copies under `.agents/skills` support project-local Codex discovery. No global installation has been performed. Record any local adaptation and verification here. A file existing, a host discovering it and an agent using it correctly are three different observations.
 
 | Skill | Use | Source/revision | Invocation and verification |
 |---|---|---|---|
+| [kb-prepare](kb-prepare/SKILL.md) | Prepare a dated, source-linked brief and return corrections to its owner. | Local template operating extension | Explicit loading; native discovery in a receiving host remains unverified |
+| [kb-converse](kb-converse/SKILL.md) | Recover, develop and preserve source-linked conversation across sessions. | Local template operating extension | Explicit loading; host connections and cross-host behavior remain unverified |
 | [kb-orient](kb-orient/SKILL.md) | Find relevant knowledge, recover context or choose questions and ideas to revisit in this collection. | Local template completion v0.2 | Distribution tested with explicit loading and Codex CLI 0.160.0 discovery; verify the receiving host |
 | [kb-capture](kb-capture/SKILL.md) | Preserve supplied sources in full when asked to save or file material in this collection. | Local template completion v0.2 | Distribution tested with explicit loading and Codex CLI 0.160.0 discovery; verify the receiving host |
 | [kb-integrate](kb-integrate/SKILL.md) | Connect captured material to existing knowledge, reconcile claims and update their owning records. | Local template completion v0.2 | Distribution tested with explicit loading and Codex CLI 0.160.0 discovery; verify the receiving host |

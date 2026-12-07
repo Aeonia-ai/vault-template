@@ -15,3 +15,6 @@
 - [Useful depth inside subjects](subject-structure.md)
 
 - [Describe a repeatable activity](repeatable-activities.md)
+
+- [Preparing and resuming conversations](portable-host.md)
+- [Map subjects to their owners](family-coverage.md)

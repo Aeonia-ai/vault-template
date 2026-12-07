@@ -3,6 +3,7 @@
 > Links only; content lives in the linked records.
 
 - [artifact](artifact.md)
+- [briefing](briefing.md)
 - [claim](claim.md)
 - [concept](concept.md)
 - [decision](decision.md)
