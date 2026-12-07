@@ -83,6 +83,10 @@ def adapt_instructions(root, helper_prefix):
 def copy_toolkit(source, target):
     """Copy one shared runtime definition, excluding the distribution test driver."""
     target.mkdir(parents=True, exist_ok=True)
+    license_file = source / 'LICENSE'
+    if not license_file.is_file():
+        license_file = source.parent / 'LICENSE'
+    shutil.copyfile(license_file, target / 'LICENSE')
     for name in TOOLKIT_DOCUMENTS:
         shutil.copyfile(source / name, target / name)
     for name in TOOLKIT_DIRECTORIES:
