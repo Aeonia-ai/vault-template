@@ -2,6 +2,12 @@
 
 A local, file-based knowledge base for people and their AI assistants. It provides setup, exact source capture, linked records, 33 optional subject workflows, search, continuity, existing-vault adoption and tested backup/restore. Released under the [MIT License](LICENSE). On GitHub, choose **Use this template → Create a new repository**, then clone your copy and follow the setup instructions below.
 
+## Start with your AI assistant
+
+Copy this into a fresh chat with an assistant that can work with local files.
+
+> Help me start a personal knowledge vault using https://github.com/Aeonia-ai/vault-template. Read README.md and BOOTSTRAP.md. Ask where I want to keep my vault and what I’d like to remember first. Set it up, help me save that first item, and give me a question I can ask in a fresh chat to find it again.
+
 ## Current completion status
 
 The toolkit includes capture, lexical retrieval, linked context, reviewed maintenance, integrity and recovery commands. The generalized operating workflow is still being validated; first-human and graphical trials remain unverified. The [revised operating design](system/docs/architecture.md#proposed-revision-complete-the-generalized-operating-model) separates implemented features from unfinished work.
@@ -60,16 +66,6 @@ Use `--profile team` or `--profile project` for other ownership namespaces. Setu
 ## Give it to your assistant
 
 Open the new collection as a project and ask the assistant to read BOOTSTRAP.md. AGENTS.md and CLAUDE.md route there. Eight project-local skills are available through Codex's `.agents/skills` discovery convention, with canonical instructions in `system/skills/`. Other hosts can load them explicitly. See [host setup and its tested boundary](system/methods/host-setup.md).
-
-A short handoff you can give your assistant:
-
-```text
-Read README.md and BOOTSTRAP.md in this repository. Set up my personal
-knowledge base at [NEW_DIRECTORY] for [OWNER_ID], starting with [TOPICS].
-Preserve any existing material, demonstrate capture and integration,
-verify the result, and leave a starting page and a resume point.
-Ask only for choices I have not supplied.
-```
 
 Give a setup agent the [full bootstrap assignment](system/docs/bootstrap-assignment.md) when it needs the larger design and conventions. Its opening table maps the generic design to the helper's actual generated paths. Open the collection directory as an Obsidian vault to browse it. Folder names express ownership; actual repository and filesystem permissions determine access.
 
